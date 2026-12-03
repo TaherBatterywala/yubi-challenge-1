@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local reference PDFs (do not push to evaluation repo)
+docs_ref/
+*.pdf
