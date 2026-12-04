@@ -106,8 +106,13 @@ def _evaluate_dcf(
         weighted_time = _ZERO
         conv_sum = _ZERO
 
-        for cf, t in zip(future_flows, periods):
-            df = base ** (-t)
+        # Discount factor recurrence: df_i = df_{i-1} / base avoids N-1 transcendental pow() calls.
+        df = base ** (-periods[0])
+        step_df = _ONE / base
+
+        for idx, (cf, t) in enumerate(zip(future_flows, periods)):
+            if idx > 0:
+                df = df * step_df
             pv = cf.total_amount * df
             dirty_price += pv
             weighted_time += (t / m_dec) * pv
