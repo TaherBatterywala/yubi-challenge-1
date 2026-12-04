@@ -1,8 +1,12 @@
 **Submission Header:** Problem 1 - High-Precision Bond Pricing Engine
+
 **Candidate Name:** Taher Batterywala
-**Institution & Roll Identifier:** VIT Bhopal University | 23BAI10502
+
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BAI10502
+
 **GitHub Repository Link:** https://github.com/TaherBatterywala/yubi-challenge-1
-**Target Commit Hash:** ea3052420cb91a41a316a22ce95fbd0d52f57ca3
+
+**Target Commit Hash:** e916fe46583b70224ea524f210de549483a74c10
 
 ---
 
