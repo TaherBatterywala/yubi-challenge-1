@@ -7,6 +7,7 @@ name = "yubi-bond-engine"
 version = "0.1.0"
 description = "Deterministic high-precision bond pricing and institutional demand elasticity engine"
 readme = "README.md"
+authors = [{ name = "Taher Batterywala", email = "taherbatterywala1105@gmail.com" }]
 requires-python = ">=3.11,<3.13"
 dependencies = [
     "numpy==2.1.3",
